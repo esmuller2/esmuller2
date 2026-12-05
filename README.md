@@ -1,15 +1,15 @@
+# 💫 About Me:
+🔭 I’m currently working on C# and .NET applications, focusing on desktop development and programming fundamentals.<br><br>👯 I’m looking to collaborate on C# and .NET open-source projects.<br><br>🤝 I’m looking for help with software architecture, design patterns and clean code practices.<br><br>🌱 I’m currently learning advanced C#, the .NET ecosystem, WPF, algorithms and unit testing.<br><br>💬 Ask me about C#, .NET, object-oriented programming and desktop application development.<br><br>⚡ Fun fact: I enjoy solving programming challenges and constantly improving the quality of my code.
 
-## 🎯 Junior Frontend Developer
 
-👨‍💻 React • TypeScript • JavaScript 
-##### 🎓 Technical education | 💻 Passion for modern web technologies
+## 🌐 Socials:
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/torpeda0955) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jakub-lubszczyk-03b949396/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jakub.lubsz@gmail.com) 
 
-## 🚀 About Me
-I am a Junior Frontend Developer with a technical background and strong motivation to grow in the IT industry. On a daily basis, I work with React, TypeScript, and JavaScript, building modern, responsive, and functional user interfaces.
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=esmuller2&theme=shadow_red&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=esmuller2&theme=shadow_red&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=esmuller2&theme=shadow_red&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-For me, frontend development is not only about writing code, but also about design, usability, performance, and accessibility. I focus on writing clean, readable, and well-structured code, following best practices and a component-based approach.
-
-## Feedback
-
-If you have any feedback, please reach out to us at jakub.lubsz@gmail.com
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
