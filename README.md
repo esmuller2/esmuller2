@@ -64,13 +64,10 @@ I'm an aspiring software developer from Poland with a strong interest in **C# an
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=esmuller2&amp;theme=tokyonight&amp;hide_border=true&amp;show_icons=true" />
-  <img width="40%" alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=esmuller2&amp;theme=tokyonight&amp;hide_border=true&amp;layout=compact" />
-
+  <img width="95%" alt="Aggregate GitHub statistics including authorized private repositories" src="./assets/profile-stats.svg" />
   <img width="80%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=esmuller2&amp;theme=tokyonight&amp;hide_border=true" />
 </div>
 
-<!-- PROFILE_STATS_PENDING -->
 
 ---
 
