@@ -64,16 +64,13 @@ I'm an aspiring software developer from Poland with a strong interest in **C# an
 ## 📊 GitHub Stats
 
 <div align="center">
+  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=esmuller2&amp;theme=tokyonight&amp;hide_border=true&amp;show_icons=true" />
+  <img width="40%" alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=esmuller2&amp;theme=tokyonight&amp;hide_border=true&amp;layout=compact" />
 
-[![GitHub Stats](https://github-readme-stats.shion.dev/api?username=esmuller2&theme=tokyonight&hide_border=true&show_icons=true)](https://github.com/esmuller2)
-
-[![Most used languages](https://github-readme-stats.shion.dev/api/top-langs/?username=esmuller2&theme=tokyonight&hide_border=true&layout=compact)](https://github.com/esmuller2?tab=repositories)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=esmuller2&theme=tokyonight&hide_border=true)](https://github.com/esmuller2)
-
-[View my contribution activity](https://github.com/esmuller2)
-
+  <img width="80%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=esmuller2&amp;theme=tokyonight&amp;hide_border=true" />
 </div>
+
+<!-- PROFILE_STATS_PENDING -->
 
 ---
 
