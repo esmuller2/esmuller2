@@ -1,0 +1,28 @@
+name: Profile statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate aggregate SVG
+        env:
+          STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+        run: python3 scripts/profile_stats.py
+      - name: Publish SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile statistics"
+            git push
+          fi
