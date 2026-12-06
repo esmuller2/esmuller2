@@ -1,6 +1,9 @@
 name: Profile statistics
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/profile-stats.yml'
   schedule:
     - cron: '23 4 * * *'
 permissions:
@@ -17,11 +20,30 @@ jobs:
         env:
           STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
         run: python3 scripts/profile_stats.py
+      - name: Connect generated statistics to README
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("README.md")
+          s = p.read_text()
+          if "<!-- PROFILE_STATS_PENDING -->" in s:
+              start = s.index("## 📊 GitHub Stats")
+              end = s.index("\n---", start)
+              section = """## 📊 GitHub Stats
+
+          <div align="center">
+            <img width="95%" alt="Aggregate GitHub statistics including authorized private repositories" src="./assets/profile-stats.svg" />
+            <img width="80%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=esmuller2&amp;theme=tokyonight&amp;hide_border=true" />
+          </div>
+
+          """
+              p.write_text(s[:start] + section + s[end:])
+          PY
       - name: Publish SVG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile-stats.svg
+          git add assets/profile-stats.svg README.md
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile statistics"
             git push
