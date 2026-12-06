@@ -65,14 +65,13 @@ I'm an aspiring software developer from Poland with a strong interest in **C# an
 
 <div align="center">
 
-<a href="https://github.com/esmuller2">
-  <img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=esmuller2&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;title_color=9b72f2&amp;icon_color=9b72f2" />
-  <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esmuller2&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;title_color=9b72f2" />
-</a>
+[![GitHub Stats](https://github-readme-stats.shion.dev/api?username=esmuller2&theme=tokyonight&hide_border=true&show_icons=true)](https://github.com/esmuller2)
 
-<a href="https://github.com/esmuller2">
-  <img width="95%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=esmuller2&amp;theme=github-compact&amp;hide_border=true&amp;line=9b72f2&amp;point=c4b5fd" />
-</a>
+[![Most used languages](https://github-readme-stats.shion.dev/api/top-langs/?username=esmuller2&theme=tokyonight&hide_border=true&layout=compact)](https://github.com/esmuller2?tab=repositories)
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=esmuller2&theme=tokyonight&hide_border=true)](https://github.com/esmuller2)
+
+[View my contribution activity](https://github.com/esmuller2)
 
 </div>
 
