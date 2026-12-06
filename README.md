@@ -51,6 +51,16 @@ I'm an aspiring software developer from Poland with a strong interest in **C# an
 - **Algorithms & OOP** — improving problem-solving skills and object-oriented design.
 - **Web & mobile development** — expanding my experience with React, TypeScript and Java.
 
+## 🎮 Game Development
+
+Alongside my main focus on C# and .NET, I'm also interested in game development and interactive experiences within the Roblox ecosystem.
+
+![Roblox](https://img.shields.io/badge/Roblox-24292F?style=for-the-badge&logo=roblox&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white)
+![Luau](https://img.shields.io/badge/Luau-512BD4?style=for-the-badge&logo=lua&logoColor=white)
+
+**Areas of interest:** gameplay scripting, game mechanics and interactive systems.
+
 ## 🗺️ Learning Roadmap
 
 | Current focus | Next steps |
