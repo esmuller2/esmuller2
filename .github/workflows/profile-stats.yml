@@ -5,7 +5,7 @@ on:
     paths:
       - '.github/workflows/profile-stats.yml'
   schedule:
-    - cron: '23 4 * * *'
+    - cron: '23 * * * *'
 permissions:
   contents: write
 concurrency:
