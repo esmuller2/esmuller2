@@ -74,7 +74,7 @@ Alongside my main focus on C# and .NET, I'm also interested in game development 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="95%" alt="Aggregate GitHub statistics including authorized private repositories" src="./assets/profile-stats.svg" />
+  <img width="95%" alt="Aggregate GitHub statistics including authorized private repositories" src="./assets/profile-stats-a3d5bb5e01815ace.svg" />
   <img width="80%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=esmuller2&amp;theme=tokyonight&amp;hide_border=true" />
 </div>
 
