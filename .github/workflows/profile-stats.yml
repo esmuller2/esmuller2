@@ -26,24 +26,25 @@ jobs:
           from pathlib import Path
           p = Path("README.md")
           s = p.read_text()
-          if "<!-- PROFILE_STATS_PENDING -->" in s:
-              start = s.index("## 📊 GitHub Stats")
-              end = s.index("\n---", start)
-              section = """## 📊 GitHub Stats
-
-          <div align="center">
-            <img width="95%" alt="Aggregate GitHub statistics including authorized private repositories" src="./assets/profile-stats.svg" />
-            <img width="80%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=esmuller2&amp;theme=tokyonight&amp;hide_border=true" />
-          </div>
-
-          """
-              p.write_text(s[:start] + section + s[end:])
+          import hashlib, re
+          svg = Path("assets/profile-stats.svg")
+          version = hashlib.sha256(svg.read_bytes()).hexdigest()[:16]
+          updated, count = re.subn(
+              r'src="\./assets/profile-stats(?:-[a-f0-9]{16})?\.svg"',
+              f'src="./assets/profile-stats-{version}.svg"', s)
+          if count != 1:
+              raise SystemExit("Expected one profile stats image in README")
+          svg.replace(svg.with_name(f"profile-stats-{version}.svg"))
+          for old in svg.parent.glob("profile-stats-*.svg"):
+              if re.fullmatch(r"profile-stats-[a-f0-9]{16}\.svg", old.name) and old.stem != f"profile-stats-{version}":
+                  old.unlink()
+          p.write_text(updated)
           PY
       - name: Publish SVG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile-stats.svg README.md
+          git add -A -- 'assets/profile-stats*.svg' README.md
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile statistics"
             git push
