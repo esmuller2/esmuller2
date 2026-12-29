@@ -4,8 +4,6 @@
 
 ### Aspiring .NET Developer | C# Enthusiast
 
-*Building applications. Solving problems. Writing better code every day.*
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-lubszczyk-03b949396/)
 ![Focus](https://img.shields.io/badge/Focus-.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
