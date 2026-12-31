@@ -85,6 +85,4 @@ Alongside my main focus on C# and .NET, I'm also interested in game development 
 
 [LinkedIn](https://www.linkedin.com/in/jakub-lubszczyk-03b949396/)
 
-*Always learning. Always improving.*
-
 </div>
